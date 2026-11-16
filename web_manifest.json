@@ -1,0 +1,11 @@
+{
+  "version": "1c6f685fde",
+  "files": {
+    "index.html": "9e676f07adad88c62ba2f21ec492ee90d98b1e2aa751cc740aca3c6731d12126",
+    "app.js": "a8d9965c2ccceacbfcbe85b180f05844ced3243018fe70b98d48758327c3309d",
+    "styles.css": "cfd22d4ef378208e438197e32dbcf08806b2d700824f5f202169c8f51037b669",
+    "vendor/codemirror.bundle.js": "a34106c715455d9ba06769c0d035b23f034036ab9dfef8ccfb0da8024453ba2e",
+    "vendor/jszip.min.js": "b35b0445997d7ee9d21d28f74fb75802309a789c3d32e950c5860f38a0eb1f52",
+    "data/game-schemes.js": "c6d20ad0c38c899262f49a42685f4e2bb75b31d50ffd64220a8654197bfbf262"
+  }
+}
