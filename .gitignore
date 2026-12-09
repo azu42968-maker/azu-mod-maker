@@ -4,3 +4,6 @@ wen_manifest.json
 __pycache__/
 *.pyc
 build/
+Ejecutables/
+dist/
+release/
