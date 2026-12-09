@@ -1,3 +1,6 @@
 Ejecutables
 make_web_manifest.py
 wen_manifest.json
+__pycache__/
+*.pyc
+build/
